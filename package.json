@@ -5,7 +5,9 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "start:local": "node src/index.js --db=local",
+    "start:aiven": "node src/index.js --db=aiven"
   },
   "keywords": [],
   "author": "",
